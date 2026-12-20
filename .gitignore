@@ -1,0 +1,22 @@
+# Secrets
+secrets.h
+**/secrets.h
+
+# Arduino build files
+build/
+*.elf
+*.hex
+*.bin
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
